@@ -1,0 +1,24 @@
+/* MY LIFE GARDEN CSS */
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&family=Cormorant+Garamond:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
+
+:root{
+    --pink:#F7D5E5;
+    --blush:#F2C9D8;
+    --cream:#FFF6E8;
+    --yellow:#F8E6A0;
+    --matcha:#B7C58B;
+    --sage:#D0DEC3;
+    --blue:#D9E8F9;
+    --lavender:#E7DDF8;
+    --coral:#F18B6D;
+    --ink:#403636;
+}
+
+body{background:var(--cream);font-family:Cairo,sans-serif;color:var(--ink);}
+.page{width:92%;max-width:1200px;margin:auto;padding:30px;}
+.paper{background:white;padding:20px;border-radius:20px;margin:20px 0;box-shadow:0 8px 18px rgba(0,0,0,.1);}
+.nav-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;}
+.nav-piece{padding:20px;border-radius:20px;}
+.pink{background:var(--pink);} .blue{background:var(--blue);} .yellow{background:var(--yellow);}
+.green{background:var(--sage);} .lavender{background:var(--lavender);} .coral{background:var(--blush);}
+.scrap-btn{padding:10px 15px;border:none;border-radius:20px;cursor:pointer;}
